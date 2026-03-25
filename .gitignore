@@ -1,0 +1,92 @@
+# ===========================
+# Maven
+# ===========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ===========================
+# Spring Boot
+# ===========================
+spring-shell.log
+*.log
+logs/
+
+# ===========================
+# Environment & Secrets
+# ===========================
+.env
+.env.*
+*.env
+application-prod.yml
+application-staging.yml
+application-local.yml
+secrets.yml
+secrets.properties
+
+# ===========================
+# IDE — IntelliJ IDEA
+# ===========================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# ===========================
+# IDE — VS Code
+# ===========================
+.vscode/
+*.code-workspace
+
+# ===========================
+# IDE — Eclipse
+# ===========================
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# ===========================
+# Docker
+# ===========================
+.docker/
+docker-compose.override.yml
+
+# ===========================
+# OS
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# AWS
+# ===========================
+.aws/
+*.pem
+*.key
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
